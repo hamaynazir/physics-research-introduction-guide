@@ -1,53 +1,59 @@
-# Physics Research Introduction Guide
+# ڕێنمایی نووسینی پێشەکیی توێژینەوەی فیزیا
 
-A reusable Claude prompt and optional language-editing checklist for fourth-year BSc Physics students at the University of Sulaimani. This is a student resource, not an official university policy.
+پرۆمپتێکی ئامادە بۆ Claude و ڕێنماییی پێداچوونەوە بە زمان، بۆ خوێندکارانی قۆناغی چواری بەشی فیزیای زانکۆی سلێمانی. ئەمە سەرچاوەیەکی یارمەتیدەری خوێندکارانە، نە ڕێنماییەکی فەرمیی زانکۆ.
 
-## Start here
+<a name="start-here"></a>
+## لێرەوە دەست پێ بکە
 
-**[Master prompt](PROMPT.md) | [Open Claude](https://claude.ai/new) | [Editing settings](#optional-academic-language-editing) | [Free testing tools](#free-testing-tools)**
+**[پرۆمپتی سەرەکی](PROMPT.md) | [کردنەوەی Claude](https://claude.ai/new) | [ڕێکخستنەکانی دەستکاریی زمان](#optional-academic-language-editing) | [ئامرازە خۆڕاییەکانی پشکنین](#free-testing-tools)**
 
-### Step 1 — Copy the prompt
+### هەنگاوی 1 — کۆپی‌کردنی پرۆمپت
 
-Open [PROMPT.md](PROMPT.md). Click **Copy raw file** (the copy icon) to copy the entire prompt.
+فایلی [PROMPT.md](PROMPT.md) بکەرەوە. کلیک لە **Copy raw file** (ئایکۆنی کۆپی‌کردن) بکە بۆ کۆپی‌کردنی هەموو پرۆمپتەکە.
 
-### Step 2 — Open Claude
+### هەنگاوی 2 — کردنەوەی Claude
 
-Go to [Claude](https://claude.ai/new) and start a new chat. Enable document creation and web research if these capabilities are available to you.
+بڕۆ بۆ [Claude](https://claude.ai/new) و گفتوگۆیەکی نوێ دەست پێ بکە. ئەگەر تایبەتمەندیی دروستکردنی فایل و گەڕان لە وێب بەردەست بوون، چالاکیان بکە.
 
-### Step 3 — Enter your research title
+### هەنگاوی 3 — نووسینی ناونیشانی توێژینەوە
 
-Paste the prompt into Claude. Replace `[INSERT TITLE]` with your own research title. If you have preferred papers or references, add them in the optional references field or attach them. Otherwise, leave that field blank.
+پرۆمپتەکە لە Claude دابنێ (Paste). لە شوێنی `[INSERT TITLE]` ناونیشانی توێژینەوەکەت بە ئینگلیزی بنووسە. ئەگەر وتارێکی زانستی یان سەرچاوەی دیاریکراوت هەیە، لە بەشی `Preferred references (optional)` دایبنێ یان فایلەکانی هاوپێچ بکە. ئەگەر سەرچاوەت نییە، ئەو بەشە بە بەتاڵی بهێڵەوە.
 
-### Step 4 — Generate and download the Word document
+**پرۆمپتەکە مەگۆڕە بۆ کوردی؛ پێشەکی و سەرچاوەکانی ڕاپۆرتەکە دەبێت بە ئینگلیزی بن.**
 
-Send the completed prompt. Download the resulting **.docx** file once Claude finishes. Read the introduction and check that the research questions and objectives match your actual project. Make sure the Introduction is 3–5 pages, with references starting on a separate page.
+### هەنگاوی 4 — دروستکردن و داگرتنی فایلی Word
 
-### Step 5 — Review the language (optional)
+پرۆمپتە پڕکراوەکە بنێرە. کاتێک Claude تەواوی کرد، فایلی **.docx** دابگرە. پێشەکییەکە بخوێنەرەوە و دڵنیا بە کە پرسیار و ئامانجەکانی توێژینەوە لەگەڵ پڕۆژەکەت دەگونجێن. پێشەکییەکە دەبێت 3–5 لاپەڕە بێت و بەشی References لە لاپەڕەیەکی جیاواز دەست پێ بکات.
 
-If your university permits external writing assistance, use the [optional editing settings](#optional-academic-language-editing) below for selected awkward passages. Compare the revised wording with the original and confirm the meaning and citations remain correct.
+### هەنگاوی 5 — پێداچوونەوە بە زمان (ئارەزوومەندانە)
 
-### Step 6 — Check similarity and AI reports (optional)
+ئەگەر زانکۆ ڕێگە بە بەکارهێنانی ئامرازی دەرەکی بۆ باشترکردنی نووسین دەدات، دەتوانیت [ڕێکخستنەکانی دەستکاریی زمان](#optional-academic-language-editing) بۆ ئەو بەشانە بەکاربهێنیت کە دەربڕینیان ڕوون نییە. دەقی دەستکاریکراو لەگەڵ دەقی سەرەکی بەراورد بکە و دڵنیا بە کە مانا و ئاماژەدان بە سەرچاوەکان دروست ماونەتەوە.
 
-Use the [free testing tools](#free-testing-tools) below, if your university permits them. Check similarity for missing citations and quotation problems. Treat AI flags as uncertain indicators, not proof of authorship.
+### هەنگاوی 6 — پشکنینی هاوشێوەیی و ڕاپۆرتی AI (ئارەزوومەندانە)
 
-### Step 7 — Check before submitting
+ئەگەر زانکۆ ڕێگەی پێ دەدات، [ئامرازە خۆڕاییەکانی پشکنین](#free-testing-tools) بەکاربهێنە. لە ڕاپۆرتی هاوشێوەییدا بەدوای کەموکوڕیی ئاماژەدان بە سەرچاوە و کێشەی گێڕانەوەی ڕاستەوخۆدا بگەڕێ. نیشانەکانی AI تەنها ئاماژەن و بەڵگەی یەکلاکەرەوەی نووسەری دەق نین.
 
-Verify the scientific claims and sources, check the document formatting, and follow your supervisor's requirements for academic integrity and AI disclosure. Ask your supervisor about any unclear research requirements.
+### هەنگاوی 7 — پشکنینی کۆتایی پێش پێشکەشکردن
 
-## Formatting at a glance
+دروستیی زانیارییە زانستییەکان و سەرچاوەکان بپشکنە. ڕێکخستن و شێوازی فایلەکە بپشکنە و پابەند بە ڕێنماییەکانی سەرپەرشتیارەکەت سەبارەت بە ئەمانەتداریی ئەکادیمی و ئاشکراکردنی بەکارهێنانی AI بە. ئەگەر داواکارییەکی توێژینەوە ڕوون نییە، لە سەرپەرشتیارەکەت بپرسە.
 
-Times New Roman, 12 pt body, 14 pt headings, 1.5 line spacing, A4; 1.5-inch left margin, 1-inch top/right/bottom margins; justified body; centered page numbers starting at 1; Harvard referencing. The introduction is 3–5 pages, excluding the bibliography.
+## ڕێکخستنەکانی فایلی Word
 
-## Optional academic language editing
+Times New Roman, 12 pt body, 14 pt headings, 1.5 line spacing, A4; 1.5-inch left margin, 1-inch top/right/bottom margins; justified body; centered page numbers starting at 1; Harvard referencing. The introduction is 3-5 pages, excluding the bibliography.
 
-[Open Turnitout](https://turnitout7.streamlit.app/?node=worker&page=remover) only if your university allows external writing-assistance tools and you can share the text appropriately. Use it for language clarity, not to conceal AI use or evade a similarity checker. Work on selected passages rather than uploading an entire unpublished research project; keep the source version and verify every edit manually.
+<a name="optional-academic-language-editing"></a>
+## باشترکردنی زمانی ئەکادیمی (ئارەزوومەندانە)
 
-Recommended conservative starting settings (compared with the site's inspected defaults):
+[کردنەوەی Turnitout](https://turnitout7.streamlit.app/?node=worker&page=remover)
+
+تەنها ئەگەر زانکۆ ڕێگە بە ئامرازە دەرەکییەکانی دەستکاریی نووسین دەدات و ڕێگەپێدراویت دەقەکە هاوبەش بکەیت، ئەم ئامرازە بەکاربهێنە. بۆ ڕوونترکردنەوەی زمان بەکاری بهێنە، نە بۆ شاردنەوەی بەکارهێنانی AI یان تێپەڕاندنی پشکنینی هاوشێوەیی. لەسەر بەشە هەڵبژێردراوەکان کار بکە، نە بارکردنی تەواوی توێژینەوەی بڵاونەکراوە. وەشانی سەرەکی بپارێزە و هەر دەستکارییەک بە خۆت بپشکنە.
+
+ڕێکخستنە پێشنیارکراوەکان بۆ دەستپێکردن، بەراورد بە ڕێکخستنە بنەڕەتییەکانی ماڵپەڕەکە (ناو و بەهاکانی ڕێکخستنەکان بە ئینگلیزی هێڵراونەتەوە بۆ ئەوەی بە ئاسانی بیان دۆزیتەوە):
 
 | Setting | Change to |
 |---|---|
 | Style Preset | Academic / Technical |
-| Humanizing Intensity | 25–35% (start at 30%) |
+| Humanizing Intensity | 25-35% (start at 30%) |
 | Synonym Swapping | Off |
 | Determiner Swapping | Off |
 | Sentence Fusion | Off |
@@ -61,38 +67,37 @@ Recommended conservative starting settings (compared with the site's inspected d
 | Conceptual Bridging | Off |
 | Information Reordering | Off |
 
-Leave other options at their defaults, including citation insertion off. These settings are suggestions for conservative academic editing, not independently tested performance thresholds or predicted AI-detection results. Controls can change as the site updates. Turnitout is an independent third-party website; its privacy and accuracy claims have not been independently verified. Never send private information or unpublished data without authorization.
+ڕێکخستنەکانی تر وەک خۆیان بهێڵەوە (Default)؛ دانانی سەرچاوە بە شێوەی خۆکار (Citation Insertion) ناچالاک (Off) بێت. ئەمانە تەنها پێشنیارن بۆ دەستکارییەکی سنوورداری ئەکادیمی، نە ئەنجامی سەلمێنراوی تاقیکردنەوە یان پێشبینیی ئەنجامی پشکنینی AI. لەوانەیە ڕێکخستنەکان لەگەڵ نوێکردنەوەی ماڵپەڕ بگۆڕدرێن. Turnitout ماڵپەڕێکی سەربەخۆیە؛ بانگەشەکانی سەبارەت بە تایبەتمەندیی زانیاری و دروستیی ئەنجامەکان بە سەربەخۆیی نەسەلمێنراون. زانیاریی تایبەت یان داتای بڵاونەکراوە بەبێ مۆڵەت مەبنێرە.
 
-After any editing, compare before and after, retain all scientific terms and existing citations, confirm the original meaning, and recheck the formatting and page count. Do not use automated text changes as a substitute for your own understanding. A similarity percentage is not a plagiarism verdict, and no humanizer can guarantee an AI-detection result. Follow your supervisor's rules concerning permitted AI assistance and disclose it when required.
+دوای هەر دەستکارییەک، دەقی پێشوو و نوێ بەراورد بکە، زاراوە زانستییەکان و ئاماژە بە سەرچاوەکان بپارێزە، مانای سەرەکی و ڕێکخستن و ژمارەی لاپەڕەکان بپشکنە. دەستکاریی خۆکار نابێت جێگەی تێگەیشتنی خۆت بگرێتەوە. ڕێژەی هاوشێوەیی بە تەنها بڕیار لەسەر دزینی ئەدەبی نادات و هیچ Humanizerێک ئەنجامی پشکنینی AI مسۆگەر ناکات. ڕێنمایی سەرپەرشتیارەکەت لەبارەی بەکارهێنانی AI پەیڕەو بکە و کاتێک پێویستە ئاشکرای بکە.
 
+<a name="free-testing-tools"></a>
+## ئامرازە خۆڕاییەکانی پشکنین
 
-## Free testing tools
+### A. پشکنینی دزینی ئەدەبی و هاوشێوەیی (Plagiarism)
 
-### A. Plagiarism and similarity checks
-
-| Website | Free access |
+| ماڵپەڕ | بەکارهێنانی خۆڕایی |
 |---|---|
-| [DupliChecker — Check similarity](https://www.duplichecker.com/) | Free basic check; the current input shows a 10,000-character limit. |
-| [Scribbr — Check plagiarism](https://www.scribbr.com/plagiarism-checker/) | Free preliminary risk assessment; the detailed report is paid. |
+| [DupliChecker](https://www.duplichecker.com/) | پشکنینی سەرەتایی خۆڕاییە؛ خانەی دەق لە ئێستادا سنووری 10,000 پیتی هەیە. |
+| [Scribbr](https://www.scribbr.com/plagiarism-checker/) | هەڵسەنگاندنی سەرەتایی خۆڕاییە؛ ڕاپۆرتی ورد پارەی دەوێت. |
 
-Open a checker, paste permitted text or upload an approved file, and review any matching passages and source links. Compare matches with the original sources. Correct missing attribution, quotations and citations where necessary; keep unavoidable scientific terminology.
+ماڵپەڕێک بکەرەوە، دەقێک کە ڕێگەپێدراویت هاوبەشی بکەیت دابنێ یان فایلێکی ڕێگەپێدراو بار بکە. بەشە هاوشێوەکان و لینکەکانی سەرچاوەکان بپشکنە. دەقە هاوشێوەکان بە سەرچاوە سەرەکییەکان بەراورد بکە. هەڵە و کەموکوڕییەکانی ئاماژەدان بە سەرچاوە و گێڕانەوەی ڕاستەوخۆ ڕاست بکەرەوە؛ زاراوە پێویستە زانستییەکان بپارێزە.
 
-### B. AI-writing checks
+### B. پشکنینی نووسینی AI
 
-| Website | Free access |
+| ماڵپەڕ | بەکارهێنانی خۆڕایی |
 |---|---|
-| [HumanizeAI.pro — AI Detector](https://www.humanizeai.pro/detector) | Advertises free, unlimited checks without signing in. |
-| [GPTZero — AI Detector](https://gptzero.me/) | Free basic scans; [free plan limits](https://support.gptzero.me/articles/1272562776-what-is-the-difference-between-the-free-and-paid-for-planspricing) include 10,000 characters per scan and 10,000 words per month. |
+| [HumanizeAI.pro — AI Detector](https://www.humanizeai.pro/detector) | بەپێی ماڵپەڕەکە، پشکنینی خۆڕایی و بێ سنوورە، بەبێ چوونەژوورەوە. |
+| [GPTZero — AI Detector](https://gptzero.me/) | پشکنینی سەرەتایی خۆڕاییە؛ [سنووری پلانی خۆڕایی](https://support.gptzero.me/articles/1272562776-what-is-the-difference-between-the-free-and-paid-for-planspricing): 10,000 پیت بۆ هەر پشکنینێک و 10,000 وشە لە مانگێکدا. |
 
-Open a detector, enter permitted text and review its report. A flag may be a false positive, particularly for formal academic writing. Do not change correct writing merely to lower a score or try to conceal AI use. Keep your drafts and source notes, and disclose assistance as required.
+ئامرازی پشکنین بکەرەوە، دەقی ڕێگەپێدراو دابنێ و ڕاپۆرتەکە بخوێنەرەوە. نیشانەی AI لەوانەیە هەڵە بێت، بە تایبەتی لە نووسینی فەرمی و ئەکادیمیدا. دەقی دروست تەنها بۆ کەمکردنەوەی ڕێژەی AI مەگۆڕە و هەوڵی شاردنەوەی بەکارهێنانی AI مەدە. ڕەشنووس و تێبینییەکانی سەرچاوەکانت بپارێزە و ئەگەر پێویستە، یارمەتییەکانی AI ئاشکرا بکە.
 
-**Important:** These are independent third-party tools, not the university's Turnitin report. They may miss private student papers or other sources. No score establishes plagiarism, authorship, or compliance with academic rules. Follow your supervisor's instructions and check privacy terms before sharing work. See [Turnitin's own guidance on AI report limitations](https://guides.turnitin.com/hc/en-us/articles/22774058814093-Using-the-AI-Writing-Report). Free access and limits were checked from the providers' websites on 30 December 2026; results and data-handling practices were not independently tested.
+**گرنگ:** ئەمانە ئامرازی سەربەخۆن، نە ڕاپۆرتی Turnitinی زانکۆ. لەوانەیە دەقە تایبەتەکانی خوێندکاران یان هەندێک سەرچاوەی تر نەدۆزنەوە. هیچ ڕێژەیەک بە تەنها دزینی ئەدەبی، نووسەری دەق، یان پابەندبوون بە ڕێسا ئەکادیمییەکان ناسەلمێنێت. ڕێنمایی سەرپەرشتیارەکەت پەیڕەو بکە و پێش هاوبەشکردنی دەق، مەرجەکانی پاراستنی تایبەتمەندیی زانیاری بخوێنەرەوە. [ڕێنمایی فەرمیی Turnitin سەبارەت بە سنوورەکانی ڕاپۆرتی AI](https://guides.turnitin.com/hc/en-us/articles/22774058814093-Using-the-AI-Writing-Report). بەکارهێنانی خۆڕایی و سنوورەکان لە 30ی کانوونی یەکەمی 2026 لە ماڵپەڕە فەرمییەکانیان پشکنران؛ دروستیی ئەنجام و شێوازی بەڕێوەبردنی داتاکانیان بە سەربەخۆیی تاقی نەکراونەتەوە.
 
-## Copy the prompt
+## کۆپی‌کردنی پرۆمپت
 
-[Open PROMPT.md](PROMPT.md) · [Open Claude](https://claude.ai/new) — click the raw or copy control to copy the full text.
+**[کردنەوەی PROMPT.md](PROMPT.md) | [کردنەوەی Claude](https://claude.ai/new)** — بۆ کۆپی‌کردنی هەموو پرۆمپتەکە، کلیک لە **Copy raw file** یان **Raw** بکە.
 
-## Responsible use
+## بەکارهێنانی بەرپرسیارانە
 
-Use this guide as a research and writing aid. You are responsible for verifying scientific claims, source attribution and your own work. Follow the university and supervisor's AI-use requirements. Never submit a draft you do not understand.
-
+ئەم ڕێنماییە وەک یارمەتیدەرێک بۆ توێژینەوە و نووسین بەکاربهێنە. تۆ بەرپرسی پشکنینی دروستیی زانیارییە زانستییەکان، ئاماژەدان بە سەرچاوەکان و کارەکەی خۆتیت. پابەند بە ڕێنماییەکانی زانکۆ و سەرپەرشتیار سەبارەت بە بەکارهێنانی AI بە. هەرگیز ڕەشنووسێک کە لێی تێناگەیت پێشکەش مەکە.
