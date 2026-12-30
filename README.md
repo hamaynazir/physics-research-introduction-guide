@@ -1,15 +1,34 @@
-# Physics Research Introduction Guide
+﻿# Physics Research Introduction Guide
 
 A reusable Claude prompt and optional language-editing checklist for fourth-year BSc Physics students at the University of Sulaimani. This is a student resource, not an official university policy.
 
-## Quick start
+## Start here
 
-1. Open Claude and enable document creation and web research if available.
-2. Copy the [master prompt](PROMPT.md) into a new chat.
-3. Replace the title placeholder with your research title; optionally add your preferred sources or attach papers.
-4. Ask Claude to create the Word file. Read and verify the source material, research objectives, citations and output yourself.
-5. Check that your Introduction takes 3–5 pages and the separate References section starts on a new page; apply supervisor-specific instructions if they differ.
-6. If permitted, use the optional language editing settings below for selected passages.
+**[Master prompt](PROMPT.md) · [Open Claude](https://claude.ai/new) · [Optional editing settings](#optional-academic-language-editing)**
+
+### Step 1 — Copy the prompt
+
+Open [PROMPT.md](PROMPT.md). Click **Copy raw file** (the copy icon) to copy the entire prompt.
+
+### Step 2 — Open Claude
+
+Go to [Claude](https://claude.ai/new) and start a new chat. Enable document creation and web research if these capabilities are available to you.
+
+### Step 3 — Enter your research title
+
+Paste the prompt into Claude. Replace `[INSERT TITLE]` with your own research title. If you have preferred papers or references, add them in the optional references field or attach them. Otherwise, leave that field blank.
+
+### Step 4 — Generate and download the Word document
+
+Send the completed prompt. Download the resulting **.docx** file once Claude finishes. Read the introduction and check that the research questions and objectives match your actual project. Make sure the Introduction is 3–5 pages, with references starting on a separate page.
+
+### Step 5 — Review the language (optional)
+
+If your university permits external writing assistance, use the [optional editing settings](#optional-academic-language-editing) below for selected awkward passages. Compare the revised wording with the original and confirm the meaning and citations remain correct.
+
+### Step 6 — Check before submitting
+
+Verify the scientific claims and sources, check the document formatting, and follow your supervisor's requirements for academic integrity and AI disclosure. Ask your supervisor about any unclear research requirements.
 
 ## Formatting at a glance
 
@@ -45,7 +64,7 @@ After any editing, compare before and after, retain all scientific terms and exi
 
 ## Copy the prompt
 
-[Open PROMPT.md](PROMPT.md) — click the raw or copy control to copy the full text.
+[Open PROMPT.md](PROMPT.md) · [Open Claude](https://claude.ai/new) — click the raw or copy control to copy the full text.
 
 ## Responsible use
 
