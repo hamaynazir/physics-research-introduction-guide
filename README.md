@@ -1,10 +1,10 @@
-﻿# Physics Research Introduction Guide
+# Physics Research Introduction Guide
 
 A reusable Claude prompt and optional language-editing checklist for fourth-year BSc Physics students at the University of Sulaimani. This is a student resource, not an official university policy.
 
 ## Start here
 
-**[Master prompt](PROMPT.md) · [Open Claude](https://claude.ai/new) · [Optional editing settings](#optional-academic-language-editing)**
+**[Master prompt](PROMPT.md) | [Open Claude](https://claude.ai/new) | [Editing settings](#optional-academic-language-editing) | [Free testing tools](#free-testing-tools)**
 
 ### Step 1 — Copy the prompt
 
@@ -26,7 +26,11 @@ Send the completed prompt. Download the resulting **.docx** file once Claude fin
 
 If your university permits external writing assistance, use the [optional editing settings](#optional-academic-language-editing) below for selected awkward passages. Compare the revised wording with the original and confirm the meaning and citations remain correct.
 
-### Step 6 — Check before submitting
+### Step 6 — Check similarity and AI reports (optional)
+
+Use the [free testing tools](#free-testing-tools) below, if your university permits them. Check similarity for missing citations and quotation problems. Treat AI flags as uncertain indicators, not proof of authorship.
+
+### Step 7 — Check before submitting
 
 Verify the scientific claims and sources, check the document formatting, and follow your supervisor's requirements for academic integrity and AI disclosure. Ask your supervisor about any unclear research requirements.
 
@@ -61,6 +65,28 @@ Leave other options at their defaults, including citation insertion off. These s
 
 After any editing, compare before and after, retain all scientific terms and existing citations, confirm the original meaning, and recheck the formatting and page count. Do not use automated text changes as a substitute for your own understanding. A similarity percentage is not a plagiarism verdict, and no humanizer can guarantee an AI-detection result. Follow your supervisor's rules concerning permitted AI assistance and disclose it when required.
 
+
+## Free testing tools
+
+### A. Plagiarism and similarity checks
+
+| Website | Free access |
+|---|---|
+| [DupliChecker — Check similarity](https://www.duplichecker.com/) | Free basic check; the current input shows a 10,000-character limit. |
+| [Scribbr — Check plagiarism](https://www.scribbr.com/plagiarism-checker/) | Free preliminary risk assessment; the detailed report is paid. |
+
+Open a checker, paste permitted text or upload an approved file, and review any matching passages and source links. Compare matches with the original sources. Correct missing attribution, quotations and citations where necessary; keep unavoidable scientific terminology.
+
+### B. AI-writing checks
+
+| Website | Free access |
+|---|---|
+| [HumanizeAI.pro — AI Detector](https://www.humanizeai.pro/detector) | Advertises free, unlimited checks without signing in. |
+| [GPTZero — AI Detector](https://gptzero.me/) | Free basic scans; [free plan limits](https://support.gptzero.me/articles/1272562776-what-is-the-difference-between-the-free-and-paid-for-planspricing) include 10,000 characters per scan and 10,000 words per month. |
+
+Open a detector, enter permitted text and review its report. A flag may be a false positive, particularly for formal academic writing. Do not change correct writing merely to lower a score or try to conceal AI use. Keep your drafts and source notes, and disclose assistance as required.
+
+**Important:** These are independent third-party tools, not the university's Turnitin report. They may miss private student papers or other sources. No score establishes plagiarism, authorship, or compliance with academic rules. Follow your supervisor's instructions and check privacy terms before sharing work. See [Turnitin's own guidance on AI report limitations](https://guides.turnitin.com/hc/en-us/articles/22774058814093-Using-the-AI-Writing-Report). Free access and limits were checked from the providers' websites on 30 December 2026; results and data-handling practices were not independently tested.
 
 ## Copy the prompt
 
