@@ -34,7 +34,7 @@ Develop naturally connected paragraphs covering:
 Move from general background to the specific research problem. Integrate these elements naturally without unnecessary subsections. Do not invent research results, objectives or experimental details.
 
 ## 4. Introduction length
-- **3–5 rendered pages of Introduction only**, ideally around 4 pages.
+- **3–4 rendered pages of Introduction only**, ideally around 3 pages.
 - The References section starts on a new page and can extend across additional pages.
 - Do not add filler or change margins, font sizes or spacing to satisfy the limit. Check the rendered introduction page count and allow for real Word pagination.
 
